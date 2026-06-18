@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rooted — Traditional Farming Technologies of Jorhat, Assam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..700&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6efe1; --paper-2:#efe6d3; --ink:#22190f; --ink-soft:#4a3d2c;
+  --green:#2f5d3a; --green-deep:#173024; --clay:#b0512a; --gold:#c4881d;
+  --line:#d8cbb0; --cream:#fbf7ee;
+  --serif:"Spectral",Georgia,serif; --display:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
+  --pageW:210mm; --pageH:297mm; --pad:18mm;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page,.hero-fig,.cover{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:#cdbfa4;color:var(--ink);font-family:var(--serif);
+  font-size:9.6pt;line-height:1.42;-webkit-font-smoothing:antialiased;}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{font-family:var(--display);font-weight:600;line-height:1.05;margin:0;color:var(--ink)}
+a{color:var(--clay);text-decoration:none}
+em{font-style:italic}
+
+/* ---------- PAGE MODEL ---------- */
+.page{position:relative;width:var(--pageW);min-height:var(--pageH);height:var(--pageH);
+  margin:14px auto;background:var(--paper);overflow:hidden;
+  box-shadow:0 18px 50px rgba(0,0,0,.32);display:flex;flex-direction:column;}
+.page .pad{padding:var(--pad);flex:1;display:flex;flex-direction:column;min-height:0}
+.bleed{padding:0}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:multiply;
+  background-image:radial-gradient(rgba(120,90,40,.05) 1px,transparent 1px);background-size:3px 3px}
+
+/* running foot */
+.foot{position:absolute;left:var(--pad);right:var(--pad);bottom:9mm;display:flex;justify-content:space-between;
+  align-items:center;font-family:var(--sans);font-size:7.6pt;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--ink-soft);border-top:1px solid var(--line);padding-top:5px}
+.foot .num{font-family:var(--display);font-weight:600;letter-spacing:0}
+
+/* ---------- COVER ---------- */
+.cover{background:
+  radial-gradient(120% 80% at 80% -10%,rgba(196,136,29,.35),transparent 55%),
+  linear-gradient(160deg,#1c3a29 0%,#173024 55%,#101f17 100%);color:var(--cream);justify-content:space-between}
+.cover .pad{padding:20mm}
+.cover-top{display:flex;justify-content:space-between;align-items:flex-start;font-family:var(--sans);
+  font-size:8.4pt;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+.cover h1{color:var(--cream);font-size:74pt;font-weight:600;letter-spacing:-.02em;line-height:.92;margin:0}
+.cover .sub{font-family:var(--serif);font-style:italic;font-size:17pt;color:#e7d9b8;max-width:15cm;margin-top:14px;line-height:1.3}
+.cover .assam{font-size:30pt;color:rgba(231,217,184,.85);margin-bottom:8px;font-family:var(--display)}
+.cover-foot{display:flex;justify-content:space-between;align-items:flex-end;font-family:var(--sans);font-size:9pt;
+  letter-spacing:.04em;color:rgba(255,255,255,.8)}
+.cover-foot b{color:#fff;font-weight:600}
+.rule-gold{height:3px;width:120px;background:linear-gradient(90deg,var(--gold),transparent);margin:18px 0}
+.stalk{position:absolute;right:-40px;top:0;bottom:0;width:340px;opacity:.16}
+
+/* ---------- KICKERS / TYPE ---------- */
+.kicker{font-family:var(--sans);font-size:8.2pt;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--clay)}
+.kicker.green{color:var(--green)}
+.dropcap::first-letter{font-family:var(--display);font-weight:600;font-size:54pt;line-height:.8;float:left;
+  padding:6px 10px 0 0;color:var(--clay)}
+.lede{font-size:11pt;line-height:1.4;color:var(--ink-soft);font-weight:400}
+.section-h{font-family:var(--display);font-size:14pt;font-weight:600;margin:0 0 4px;color:var(--green-deep);
+  display:flex;align-items:center;gap:8px}
+.section-h .ic{width:18px;height:18px;flex:none;color:var(--clay)}
+p{margin:0 0 6px}
+.small{font-size:9.2pt;color:var(--ink-soft)}
+
+/* ---------- FRONT MATTER ---------- */
+.fm h2{font-size:30pt;color:var(--green-deep);margin-bottom:4px}
+.note-box{background:var(--paper-2);border-left:3px solid var(--gold);padding:12px 16px;font-size:9.4pt;
+  color:var(--ink-soft);margin:10px 0}
+.toc-row{display:flex;align-items:baseline;gap:10px;padding:8.5px 0;border-bottom:1px dotted var(--line)}
+.toc-row .n{font-family:var(--display);font-weight:600;color:var(--clay);width:34px;font-size:13pt}
+.toc-row .t{font-family:var(--display);font-weight:600;font-size:13pt;color:var(--ink)}
+.toc-row .cat{font-family:var(--sans);font-size:7.6pt;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin-left:auto}
+.toc-row .as{font-family:var(--serif);font-style:italic;color:var(--ink-soft);font-size:11pt}
+
+/* ---------- HERO PAGE ---------- */
+.hero-fig{position:relative;height:112mm;flex:none;background:#222 center/cover no-repeat;overflow:hidden}
+.hero-fig img{width:100%;height:112mm;object-fit:cover}
+.hero-fig .scrim{position:absolute;inset:0;background:linear-gradient(0deg,rgba(16,28,20,.82) 0%,rgba(16,28,20,.15) 45%,transparent 70%)}
+.hero-fig .cap{position:absolute;left:18px;bottom:12px;right:18px;color:rgba(255,255,255,.92);font-family:var(--sans);
+  font-size:7.6pt;letter-spacing:.04em}
+.hero-fig .chno{position:absolute;top:16px;left:18px;font-family:var(--display);font-weight:600;font-size:13pt;
+  color:#fff;background:rgba(176,81,42,.92);padding:4px 12px;border-radius:2px}
+.hero-fig .cat{position:absolute;top:18px;right:18px;font-family:var(--sans);font-size:7.8pt;font-weight:600;
+  letter-spacing:.22em;text-transform:uppercase;color:#fff;background:rgba(47,93,58,.85);padding:5px 11px}
+.hero-body{padding:14px var(--pad) 0;flex:1;display:flex;flex-direction:column}
+.hero-title{font-size:33pt;line-height:.95;color:var(--green-deep);letter-spacing:-.01em}
+.hero-as{font-family:var(--display);font-size:16pt;color:var(--clay);margin:1px 0 0}
+.hero-tag{font-family:var(--serif);font-style:italic;font-size:11pt;color:var(--ink-soft);margin:6px 0 9px;max-width:15cm}
+.hero-cols{columns:2;column-gap:8mm;font-size:9.4pt}
+.hero-cols .lede{columns:1}
+
+/* ---------- CONTENT PAGES ---------- */
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:9mm}
+.stack{display:flex;flex-direction:column;gap:9px}
+.block{break-inside:avoid}
+.steps{counter-reset:s;list-style:none;padding:0;margin:6px 0 0}
+.steps li{position:relative;padding:0 0 6px 28px;font-size:9pt;line-height:1.34}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:-1px;width:21px;height:21px;
+  background:var(--green);color:#fff;font-family:var(--display);font-weight:600;font-size:10pt;border-radius:50%;
+  display:flex;align-items:center;justify-content:center}
+.tricks{list-style:none;padding:0;margin:6px 0 0}
+.tricks li{position:relative;padding:0 0 6px 20px;font-size:9pt;line-height:1.32}
+.tricks li::before{content:"";position:absolute;left:2px;top:7px;width:8px;height:8px;background:var(--gold);
+  transform:rotate(45deg)}
+.facts{margin:6px 0 0;padding:0;list-style:none;counter-reset:f}
+.facts li{position:relative;padding:6px 0;border-top:1px solid var(--line);font-size:9pt;line-height:1.32}
+.facts li b{color:var(--clay)}
+.parts{font-size:9.3pt}
+.parts .row{display:flex;gap:8px;padding:4px 0;border-bottom:1px dotted var(--line)}
+.parts .row .term{font-family:var(--display);font-weight:600;color:var(--green-deep);min-width:120px}
+
+.fig{margin:0;break-inside:avoid}
+.fig img{width:100%;height:100%;object-fit:cover;border-radius:2px;background:#e7ddc7}
+.fig figcaption{font-family:var(--sans);font-size:7pt;color:var(--ink-soft);margin-top:3px;line-height:1.25;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fig .rep{color:var(--clay);font-weight:600}
+.grid-imgs{display:grid;gap:6px}
+.g2{grid-template-columns:1fr 1fr}
+.g3{grid-template-columns:1fr 1fr 1fr}
+.ph-180 img{height:38mm}
+.ph-tall img{height:70mm}
+.ph-band img{height:34mm}
+
+.sources{font-family:var(--sans);font-size:7.2pt;color:var(--ink-soft);line-height:1.4;border-top:1px solid var(--line);padding-top:6px}
+.sources b{color:var(--ink)}
+.honesty{background:#f0ead9;border:1px solid var(--line);border-left:3px solid var(--green);padding:7px 11px;
+  font-size:8pt;color:var(--ink-soft);line-height:1.34;margin-top:4px}
+.honesty b{color:var(--green-deep)}
+
+.pull{font-family:var(--display);font-weight:500;font-size:15pt;line-height:1.25;color:var(--green-deep);
+  border-left:3px solid var(--gold);padding:4px 0 4px 14px;margin:6px 0}
+.statline{display:flex;gap:18px;margin:10px 0 4px;flex-wrap:wrap}
+.stat{flex:1;min-width:110px}
+.stat .big{font-family:var(--display);font-weight:700;font-size:25pt;color:var(--clay);line-height:1}
+.stat .lbl{font-family:var(--sans);font-size:7.4pt;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+
+/* diagrams */
+.diagram{background:var(--cream);border:1px solid var(--line);border-radius:3px;padding:10px}
+.diagram .t{font-family:var(--sans);font-size:7.6pt;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--green);margin-bottom:4px}
+
+/* ---------- SCREEN NAV ---------- */
+.nav{position:fixed;top:14px;right:14px;z-index:50;font-family:var(--sans);font-size:8.5pt;
+  background:rgba(23,48,36,.92);color:#fff;padding:8px 12px;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.nav b{color:var(--gold)}
+@media print{
+  body{background:#fff}
+  .page{margin:0;box-shadow:none;break-after:page;height:var(--pageH)}
+  .cover .pad{min-height:257mm}
+  .nav{display:none}
+  @page{size:A4;margin:0}
+}
+@media(max-width:880px){
+  :root{--pageW:96vw;--pageH:auto;--pad:6vw}
+  .page{height:auto}
+  .hero-cols,.cols2{columns:1;grid-template-columns:1fr}
+  .cover h1{font-size:48pt}
+  .nav{display:none}
+}
+</style>
+</head>
+<body>
+<div class="nav">Open in a browser, then <b>Print → Save as PDF</b> for the book</div>
+
+<!-- ================= COVER ================= -->
+<section class="page cover">
+  <div class="grain"></div>
+  <svg class="stalk" viewBox="0 0 100 400" fill="none" stroke="#e7d9b8" stroke-width="1.4">
+    <path d="M50 400 C50 300 50 200 50 60"/>
+    <g stroke-width="1">
+      <path d="M50 120 C30 110 18 120 12 134 C30 132 44 130 50 120"/>
+      <path d="M50 120 C70 110 82 120 88 134 C70 132 56 130 50 120"/>
+      <path d="M50 170 C30 160 18 170 12 184 C30 182 44 180 50 170"/>
+      <path d="M50 170 C70 160 82 170 88 184 C70 182 56 180 50 170"/>
+      <path d="M50 220 C30 210 18 220 12 234 C30 232 44 230 50 220"/>
+      <path d="M50 220 C70 210 82 220 88 234 C70 232 56 230 50 220"/>
+    </g>
+  </svg>
+  <div class="pad" style="display:flex;flex-direction:column;justify-content:space-between">
+    <div class="cover-top">
+      <span>A Plant&nbsp;An&nbsp;Idea&nbsp;×&nbsp;Farm2Food Preservation Project</span>
+      <span>Jorhat · Assam · India</span>
+    </div>
+    <div>
+      <div class="assam">ৰুটেড</div>
+      <h1>ROOTED</h1>
+      <div class="rule-gold"></div>
+      <div class="sub">A field guide to the traditional farming technologies of Jorhat &amp; Upper Assam — and one new tool that grows from the same soil.</div>
+    </div>
+    <div class="cover-foot">
+      <div>Documented &amp; compiled by<br><b>Ishaan Puri</b></div>
+      <div style="text-align:right">Volume I · Preliminary Edition<br><b>2026</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOREWORD ================= -->
+<section class="page fm">
+  <div class="grain"></div>
+  <div class="pad">
+    <div class="kicker green">Foreword</div>
+    <h2>Why a book about old tools</h2>
+    <div class="rule-gold"></div>
+    <div style="columns:2;column-gap:9mm;margin-top:6px">
+      <p class="dropcap">In the paddy fields around Jorhat, a quiet kind of engineering has been at work for centuries. A plough carved from a single block of <em>sal</em> wood. A canal that a whole village digs, owns and shares. A foot-powered lever that turns rice into festival food. A basket sealed with cow-dung that keeps a year's harvest safe. None of these tools were patented. None were sold by a company. Each was invented, refined and passed down by farmers who had only local materials, sharp observation, and the need to feed a family.</p>
+      <p>Much of that knowledge is now disappearing. As tractors, electric mills and plastic drums arrive, the old tools survive only in a few fields, in museums, or in the agricultural university here in Jorhat — rarely written down, rarely explained. When the last person who knows how to build a <em>duli</em> or set a <em>sen</em> stops, the knowledge goes with them.</p>
+      <p>This book is an attempt to slow that loss. It documents ten traditional technologies of the Jorhat and Upper-Assam region — how each one came to be, how it works, how it is still used, and the small tricks that make it work well. It is written to be read two ways: by students who should know what their grandparents built, and by farmers who might rediscover a tool worth keeping.</p>
+      <p>There is one more tool in these pages that is not old at all: the <strong>Super Seed Planter</strong>, an AI-assisted seeder I built and tested with farmers here in Jorhat through the Farm2Food Foundation. I have placed it deliberately among the others — not above them. It belongs to the same tradition: frugal, repairable, made for the small farmer, designed with the land rather than against it. The wooden plough and the AI planter are two ends of one long thread of ingenuity.</p>
+      <p style="break-inside:avoid">The purpose of this volume is <strong>preservation</strong>. It is a preliminary edition: the words and photographs gathered here will be checked, corrected and expanded on the ground in Jorhat with the Farm2Food youth team. Every error that remains is an invitation to a farmer to put it right.</p>
+    </div>
+    <div class="note-box"><b>A note on honesty.</b> Where a tool's history, name or home region is uncertain, this book says so plainly rather than inventing detail. A few technologies here (the <em>dong</em> canal, the Bodo <em>chili</em>, bamboo drip irrigation) are documented most strongly in the wider Bodoland and Northeast-India region rather than in Jorhat itself; this is flagged in each chapter. Photographs marked <span style="color:var(--clay);font-weight:600">representative</span> show the same tool or close equivalent from elsewhere in Assam where an exact Jorhat image was not yet available — these are the first slots to be replaced with the youth team's own field photographs.</div>
+  </div>
+  <div class="foot"><span>Rooted — Traditional Farming Technologies of Jorhat</span><span class="num">ii</span></div>
+</section>
+
+<!-- ================= TOC ================= -->
+<section class="page fm">
+  <div class="grain"></div>
+  <div class="pad">
+    <div class="kicker green">Contents</div>
+    <h2>The tools</h2>
+    <div class="rule-gold"></div>
+    <div id="toc" style="margin-top:8px"></div>
+    <p class="small" style="margin-top:14px">Each tool is given a three-page entry: <b>History · Today · How it works · Local tricks · Interesting facts</b>, with photographs and, where useful, a diagram.</p>
+  </div>
+  <div class="foot"><span>Rooted — Traditional Farming Technologies of Jorhat</span><span class="num">iii</span></div>
+</section>
+
+<main id="book"></main>
+
+<script src="images.js"></script>
+<script>
+/* ---------------- IMAGE HELPERS (local copy if present, else live URL) ---------------- */
+const wm = f => (window.IMG && IMG[f]) || ("https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(f));
+const drive = id => (window.IMG && IMG[id]) || ("https://drive.google.com/thumbnail?id="+id+"&sz=w1600");
+
+/* ---------------- RENDER ---------------- */
+function fig(im, cls){
+  const rep = im.rep ? '<span class="rep">Representative — </span>' : '';
+  return `<figure class="fig ${cls||''}"><img loading="lazy" src="${im.src}" alt="${(im.cap||'').replace(/"/g,'')}">
+    <figcaption>${rep}${im.cap||''}${im.credit?` <span style="opacity:.8">· ${im.credit}</span>`:''}</figcaption></figure>`;
+}
+const ICON = {
+  history:'<path d="M3 12a9 9 0 1 0 9-9 9 9 0 0 0-8 5M3 4v4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+  today:'<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+  how:'<path d="M14 6l4 4-9 9-4 1 1-4 8-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+  tricks:'<path d="M12 3l2.4 6.3L21 11l-6.6 1.7L12 19l-2.4-6.3L3 11l6.6-1.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+  facts:'<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v5M12 7.5v.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'
+};
+function sh(name,icon){return `<h3 class="section-h"><svg class="ic" viewBox="0 0 24 24">${ICON[icon]}</svg>${name}</h3>`}
+function paras(t){return t.map(p=>`<p>${p}</p>`).join('')}
+
+function chapter(c, startPage){
+  const cat = c.cat.toUpperCase();
+  // PAGE 1 — hero + history
+  const hero = `
+  <section class="page bleed">
+    <div class="hero-fig" style="background-image:url('${c.hero.src}')">
+      <div class="scrim"></div>
+      <div class="chno">${c.num<10?'0'+c.num:c.num}</div>
+      <div class="cat">${cat}</div>
+      <div class="cap">${c.hero.rep?'<span style="color:#f1c38a;font-weight:600">Representative — </span>':''}${c.hero.cap}${c.hero.credit?` · ${c.hero.credit}`:''}</div>
+    </div>
+    <div class="hero-body">
+      <div class="kicker">${c.kicker}</div>
+      <h1 class="hero-title">${c.title}</h1>
+      <div class="hero-as">${c.as||''}</div>
+      <div class="hero-tag">${c.tag}</div>
+      <div class="hero-cols">
+        <p class="lede">${c.lede}</p>
+        ${sh('History','history')}
+        ${paras(c.history)}
+      </div>
+    </div>
+    <div class="foot"><span>${c.title} — ${c.cat}</span><span class="num">${startPage}</span></div>
+  </section>`;
+
+  // PAGE 2 — how it works + today
+  const partsHtml = c.parts ? `<div class="parts">${c.parts.map(p=>`<div class="row"><span class="term">${p[0]}</span><span>${p[1]}</span></div>`).join('')}</div>` : '';
+  const howBody = c.diagram ? `<div class="diagram"><div class="t">How it works</div>${c.diagram}</div>` : '';
+  const page2 = `
+  <section class="page">
+    <div class="grain"></div>
+    <div class="pad">
+      <div class="stack">
+        <div class="block">
+          ${sh('How it works','how')}
+          ${paras(c.how)}
+          ${partsHtml}
+          ${c.steps?`<ol class="steps">${c.steps.map(s=>`<li>${s}</li>`).join('')}</ol>`:''}
+        </div>
+        ${howBody}
+        ${c.mid? c.mid : ''}
+      </div>
+    </div>
+    <div class="foot"><span>${c.title} — ${c.cat}</span><span class="num">${startPage+1}</span></div>
+  </section>`;
+
+  // PAGE 3 — tricks + facts + gallery
+  const gal = c.gallery && c.gallery.length
+    ? `<div class="grid-imgs ph-band" style="grid-template-columns:repeat(${Math.min(c.gallery.length,5)},1fr)">${c.gallery.map(g=>fig(g)).join('')}</div>` : '';
+  const page3 = `
+  <section class="page">
+    <div class="grain"></div>
+    <div class="pad">
+      <div class="stack">
+        <div class="block">
+          ${sh('Today — how it is used','today')}
+          ${paras(c.today)}
+        </div>
+        ${gal}
+        <div class="cols2">
+          <div class="block">
+            ${sh('Local tricks','tricks')}
+            <ul class="tricks">${c.tricks.map(t=>`<li>${t}</li>`).join('')}</ul>
+          </div>
+          <div class="block">
+            ${sh('Interesting facts','facts')}
+            <ul class="facts">${c.facts.map(f=>`<li>${f}</li>`).join('')}</ul>
+          </div>
+        </div>
+        ${c.honesty?`<div class="honesty"><b>On the record:</b> ${c.honesty}</div>`:''}
+        ${c.sources?`<div class="sources"><b>Sources &amp; image credits:</b> ${c.sources}</div>`:''}
+      </div>
+    </div>
+    <div class="foot"><span>${c.title} — ${c.cat}</span><span class="num">${startPage+2}</span></div>
+  </section>`;
+
+  return hero+page2+page3;
+}
+
+function renderAll(CH){
+  // TOC
+  document.getElementById('toc').innerHTML = CH.map(c=>`
+    <div class="toc-row"><span class="n">${c.num<10?'0'+c.num:c.num}</span>
+      <span class="t">${c.title}</span> <span class="as">${c.as||''}</span>
+      <span class="cat">${c.cat}</span></div>`).join('');
+  // chapters
+  let pg = 1, html='';
+  CH.forEach(c=>{ html += chapter(c, pg); pg += 3; });
+  document.getElementById('book').innerHTML = html;
+  document.querySelectorAll('img').forEach(i=>i.loading='eager');
+}
+
+const CH = [];
+
+/* ============ 01 · SUPER SEED PLANTER ============ */
+CH.push({
+  num:1, cat:"Innovation", kicker:"A new tool from the same soil",
+  title:"The Super Seed Planter", as:"AI-assisted precision seeder",
+  tag:"A frugal, push-operated seeder co-created with farmers in Jorhat — the modern descendant of every tool in this book.",
+  hero:{src:drive("1_vinbTbuSGhir911sj-DEMdprLpnEtE-"), cap:"The Super Seed Planter in the field, Jorhat, Assam", credit:"Plant An Idea"},
+  lede:"Seed sowing is the single most failure-prone step in farming: do it badly and the whole harvest suffers. The Super Seed Planter is a low-cost, hand-pushed machine that plants each seed evenly, checks it with a camera, and coats it with a germination bio-liquid — raising germination from about 60% to 90%.",
+  history:[
+    "The project began in late 2023 with a simple observation made on visits to family land in Assam: small farmers lose much of their potential harvest before a single plant emerges, because seeds are sown by hand — unevenly spaced, sometimes spoiled, rarely coated. Owning a tractor is impossible on a small plot, and ordinary seed drills are crude and useless on bumpy ground.",
+    "Built through <em>Plant An Idea</em> and guided by the Farm2Food Foundation (Deep Jyoti Sonu Brahma), the strategic-philanthropy organisation DASRA, and a Dean and mentors at Punjab Agricultural University, the first working prototype was completed in 2024.",
+    "In mid-2024 it was field-tested in <strong>Jorhat</strong> with 10+ farmers on roughly an acre of prepared land, across three local seeds — mustard, green gram and Bengal gram. Later that year the work was presented at the United Nations FAO <strong>World Food Forum</strong> in Rome as a youth-led answer to volatile yields under climate change."
+  ],
+  today:[
+    "The planter is built to be given to farmers, not sold to them — at roughly ₹5,000 a unit it is designed to be affordable, repairable and shareable. Through Farm2Food, a batch of general-model planters is being donated for the <em>rabi</em> (winter) crop season in Assam.",
+    "It is also a teaching tool: alongside the fieldwork, design-thinking and STEM workshops reached about 200 students at the Dohutia Girls School, framing agriculture as something young people can innovate in rather than leave behind."
+  ],
+  diagram:`<svg viewBox="0 0 520 230" style="width:100%;height:auto" font-family="Inter,sans-serif" font-size="10">
+    <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#b0512a"/></marker></defs>
+    <line x1="30" y1="180" x2="500" y2="180" stroke="#caa86a" stroke-width="2"/>
+    <text x="40" y="174" fill="#4a3d2c">soil line</text>
+    <!-- big wheel -->
+    <circle cx="120" cy="150" r="40" fill="none" stroke="#2f5d3a" stroke-width="3"/>
+    <circle cx="120" cy="150" r="5" fill="#2f5d3a"/>
+    <g stroke="#2f5d3a" stroke-width="1.4"><line x1="120" y1="110" x2="120" y2="190"/><line x1="80" y1="150" x2="160" y2="150"/><line x1="92" y1="122" x2="148" y2="178"/><line x1="148" y1="122" x2="92" y2="178"/></g>
+    <!-- frame/handle -->
+    <path d="M120 110 L300 70 L470 40" fill="none" stroke="#22190f" stroke-width="3"/>
+    <path d="M300 70 L300 110" stroke="#22190f" stroke-width="3"/>
+    <text x="455" y="34" fill="#22190f">push →</text>
+    <!-- seed basin + camera -->
+    <rect x="200" y="84" width="70" height="34" rx="4" fill="#efe6d3" stroke="#22190f" stroke-width="1.5"/>
+    <circle cx="235" cy="70" r="9" fill="#173024"/><circle cx="235" cy="70" r="3" fill="#c4881d"/>
+    <line x1="235" y1="79" x2="235" y2="86" stroke="#b0512a" stroke-width="1.4" marker-end="url(#ar)"/>
+    <text x="248" y="66" fill="#173024">camera + AI</text>
+    <text x="206" y="104" fill="#4a3d2c">seed basin</text>
+    <!-- control box -->
+    <rect x="312" y="84" width="48" height="30" rx="3" fill="#2f5d3a"/><text x="318" y="103" fill="#fff" font-size="8">control</text>
+    <!-- sprayer + mouth -->
+    <path d="M150 150 q40 20 70 28" fill="none" stroke="#3a78c4" stroke-width="1.6"/>
+    <path d="M225 182 l-6 -14 l12 0 z" fill="#3a78c4"/><text x="234" y="176" fill="#3a78c4">bio-liquid spray</text>
+    <path d="M120 190 l-8 14 l16 0 z" fill="#22190f"/><text x="60" y="210" fill="#4a3d2c">"mouth" drops seed → roller covers it</text>
+    <!-- IR -->
+    <circle cx="168" cy="166" r="4" fill="#b0512a"/><text x="150" y="150" fill="#b0512a" font-size="8">IR counter</text>
+  </svg>
+  <p class="small" style="margin:6px 0 0">A camera over the seed basin classifies each seed and flags spoilt ones; the control box sets a precise spray of bio-liquid; an IR sensor counts seeds and triggers the pump; a bicycle-derived suspension carries it over rough ground.</p>`,
+  how:[
+    "The planter is a rolling machine the farmer simply pushes. As the wheel turns, a row of digging “mouths” open in sequence, each dropping a single seed into the soil; a roller behind covers it. The result is even spacing and depth — the two things hand-sowing gets wrong.",
+    "What makes it “smart” is the loop above the soil. A camera watches the seed basin and runs a YOLO-v8 computer-vision model that identifies the seed type and detects damaged or spoiled seeds in real time, with under 1% error. Based on that, a small DC pump and nozzle coat each seed with a measured dose of cow urine — a traditional, freely-available germination bio-liquid — giving spoilt seeds an extra coat. An infra-red sensor counts every seed planted and sends the tally to the farmer's phone for yield prediction."
+  ],
+  parts:[
+    ["Camera + AI","Classifies seed type and spots spoilt seeds (&lt;1% error)"],
+    ["Spray system","DC pump + nozzle apply a precise coat of bio-liquid"],
+    ["Dispensing mouths","Open on contact with soil; drop one seed at a time"],
+    ["IR sensor","Counts seeds, triggers the spray, feeds the app"],
+    ["Suspension","Repurposed bicycle parts for bumpy Assam terrain"],
+    ["Power + app","Portable power bank; Bluetooth app for data &amp; control"]
+  ],
+  tricks:[
+    "Pair over Bluetooth to the controller (signal <em>JDY-31-SPP</em>, PIN 1234), then choose the seed in the app before starting a run.",
+    "Spray timing is tuneable: the default is a 0.3-second coat; switch to 0.6 seconds for thirstier seed; query the live seed count at any time.",
+    "A short motion delay means the pump only sprays while the planter is actually moving — no wasted bio-liquid at the headland.",
+    "Cow urine is used because it is free and locally available; the AI's job is to make a traditional practice <em>precise</em> rather than replace it.",
+    "Keep the design “general model” for donation runs — fewer expensive electronics means farmers can repair it themselves."
+  ],
+  facts:[
+    "<b>60% → 90%.</b> In field trials, germination rose from about 60% to over 90%.",
+    "<b>3–4 hours → 15 minutes.</b> A 7×7 m plot that took half a day by hand was sown in about fifteen minutes.",
+    "<b>Under 1% error.</b> The on-device seed-classification model misreads fewer than one seed in a hundred.",
+    "<b>~₹5,000.</b> Built largely from repurposed bicycle parts, it costs a fraction of any powered seeder.",
+    "<b>Rome, 2024.</b> The project was presented at the UN FAO World Food Forum as a youth innovation for climate-resilient farming."
+  ],
+  gallery:[
+    {src:drive("1tMhl24iwDPbOpkeloX5rma4IsbajyQ2U"), cap:"Rolling out the planter with a farmer in Jorhat", credit:"Plant An Idea"},
+    {src:drive("17Busa-utNkN80zQfERfQxBm_mMub0-xW"), cap:"Field testing on prepared land", credit:"Plant An Idea"},
+    {src:drive("15GGavOshkS6YO_1iji2DMlpLNvBVtjHy"), cap:"The seed basin and control system", credit:"Plant An Idea"},
+    {src:drive("1UFX8EQXmm_a46x93hBNurxRS0eZVpek0"), cap:"Working the machine across a plot", credit:"Plant An Idea"},
+    {src:drive("1bjNfvBUhRZ3ae_KZWFmGv1_PZhsNOu83"), cap:"With farmers during the Jorhat trials", credit:"Plant An Idea"}
+  ],
+  honesty:"This chapter is drawn from the project's own design briefs, the UN FAO presentation, and the field manual. Photographs are the maker's own. Performance figures (germination, time, error rate) come from the 2024 Jorhat trials and are being written up for independent validation.",
+  sources:"Plant An Idea / Farm2Food project briefs &amp; field trials, Jorhat, Assam (2024); UN FAO World Food Forum presentation (2024); Super Seed Planter user manual. Photographs © Ishaan Puri / Plant An Idea."
+});
+
+/* ============ 02 · NANGAL ============ */
+CH.push({
+  num:2, cat:"Tillage", kicker:"The wooden plough",
+  title:"Nangal", as:"নাঙল · the bullock plough",
+  tag:"The bullock-drawn wooden plough that has turned Assam's paddy soil for centuries — an all-local machine with almost no supply chain.",
+  hero:{src:wm("নাঙল.jpg"), cap:"A traditional Assamese wooden plough (নাঙল)", credit:"Kuldhar Rabha / Wikimedia Commons, CC BY-SA 4.0"},
+  lede:"The word <em>nangal</em> simply means “plough.” It is an <em>ard</em>, or scratch-plough: rather than turning the soil over in a slice, it cuts and shoves the earth aside — exactly the churning action wet rice needs.",
+  history:[
+    "The nangal belongs to the family of light wooden “country” ploughs found across the subcontinent, but in Assam its story is tied to wet-rice (<em>sali</em>) cultivation in the Brahmaputra valley, a staple here for well over a thousand years.",
+    "Under the Ahom kingdom (13th–19th centuries), wet-rice farming in the Sibsagar–Jorhat–Golaghat heartland was organised on a large scale, and the ox-drawn wooden plough was its basic instrument. No single “invention date” exists — the design is ancient — but it has been the defining tillage tool of Assamese paddy for many centuries.",
+    "Culturally the plough sits at the centre of the farming calendar: it is honoured by name during Bohag (Rangali) Bihu, the spring festival that opens the cultivation season."
+  ],
+  today:[
+    "The nangal is in retreat but not gone. Across the mechanised belts around Jorhat it has largely given way to the two-wheel power tiller and the tractor, which are faster and need no pair of cattle fed year-round.",
+    "It survives on smaller and subsistence holdings, on fragmented or terraced plots, on river-island (<em>char</em>) land, and as a finishing tool for the puddling and edges a tiller misses. A wooden plough costs roughly ₹1,200–1,500 and lasts about three years; its yoke lasts eight to ten."
+  ],
+  how:[
+    "The plough body is carved from hardwood — most often strong <em>sal</em> wood — and tipped with iron; the yoke and goad are wood and bamboo, tied with jute rope. Apart from the iron tip, it is a machine the farmer can source and repair entirely from the land around him.",
+    "The iron share cuts a shallow furrow, about 15 cm deep, pushing soil aside rather than inverting it. An Assam field is ploughed not once but four or five times, criss-crossing the plot, until the flooded soil becomes the soft “puddle” into which seedlings are transplanted."
+  ],
+  parts:[
+    ["Nangal muthi","Carved wooden body and handle the ploughman grips"],
+    ["Iron share","Flat iron tip that cuts the furrow; the part that wears"],
+    ["Dila","Long wooden beam linking body to yoke"],
+    ["Juwali / jungal","Sal-wood yoke laid across the bullocks' necks"],
+    ["Soljuri","Rope neck-loops that hold each animal to the yoke"],
+    ["Lauthi","Bamboo goad stick used to guide the bullocks"]
+  ],
+  steps:[
+    "Yoke a matched pair of bullocks: lay the <em>juwali</em> across their necks and tie with <em>soljuri</em> loops.",
+    "Hitch the beam (<em>dila</em>) to the yoke with rope; slide the hitch up/down to set how deep the share bites.",
+    "Walk behind, gripping the handle in one hand and the <em>lauthi</em> goad in the other, steering the pair.",
+    "Cut shallow furrows, pushing soil aside; plough the flooded field four to five times in crossing directions.",
+    "Finish with the <em>moi</em> (ladder-harrow) to smooth the surface and the <em>doli mari</em> to break remaining clods."
+  ],
+  tricks:[
+    "Time the first ceremonial furrow to Bohag Bihu in mid-April — practically, the start of land preparation before the monsoon.",
+    "Don't plough once; plough wet and many times, working the mud into a fine puddle that holds water.",
+    "With no gears, set depth by sliding the hitch point on the yoke — a small adjustment that keeps the plough level.",
+    "Make the body of <em>sal</em> for durability and simply re-tip or re-sharpen the iron share as it wears.",
+    "Pair two animals of similar size and pace so the furrow runs straight; the day before, wash and feed the cattle (Goru Bihu) — the plough is useless without healthy bullocks."
+  ],
+  facts:[
+    "<b>The plough gets a festival.</b> During Bohag Bihu, farmers observe <em>Nangal Bihu</em> — the plough is cleaned, set out and prayed before for a good harvest.",
+    "<b>The bullocks come first.</b> Goru Bihu the day before bathes the cattle and rubs them with black-gram-and-turmeric paste.",
+    "<b>A scratch-plough on purpose.</b> It loosens and stirs rather than inverting soil — precisely right for puddling wet rice.",
+    "<b>It travels with a family of tools.</b> Yoke (<em>juwali</em>), ladder-harrow (<em>moi</em>) and clod-grinder (<em>doli mari</em>) form the traditional tillage kit.",
+    "<b>An all-local machine.</b> Only the iron tip is bought-in; the rest is hardwood, bamboo and jute — technology with essentially no supply chain."
+  ],
+  gallery:[
+    {src:wm("Ploughing_the_land_in_Charoh_Mising,_Dergaon,_Assam,_India.jpg"), cap:"Bullock ploughing at Dergaon, near Jorhat", credit:"Hemchandra Mili / Wikimedia, CC0"},
+    {src:wm("'Juwoli'-_An_apparatus_used_for_pairing_the_bulls_while_ploughing.jpg"), cap:"The juwali (yoke) that pairs the bullocks", credit:"Pranabnlp / Wikimedia, CC BY-SA 4.0"},
+    {src:wm("'Moi'-_An_apparatus_used_for_smoothening_soil_after_ploughing.jpg"), cap:"The moi, dragged to smooth soil after ploughing", credit:"Pranabnlp / Wikimedia, CC BY-SA 4.0"},
+    {src:wm("'Doli_Mari'-_An_instrument_used_for_grinding_of_soil_lumps_after_ploughing.jpg"), cap:"The doli mari, used to grind soil lumps", credit:"Pranabnlp / Wikimedia, CC BY-SA 4.0"},
+    {src:wm("Women_planting_seedlings_at_a_paddy_field_of_Assam.jpg"), cap:"Transplanting into the puddled field that ploughing prepares, Assam", credit:"Diganta Talukdar / Wikimedia, CC BY-SA 4.0", rep:true}
+  ],
+  sources:"Brahma &amp; Daimary, “Traditional Agricultural Tools used by the Bodos,” IOSR-JHSS 22(5), 2017; Narzary, “Traditional Agricultural Tools of Boros,” 2019; Wikipedia, “Bohag Bihu.” Images: Wikimedia Commons (credits as captioned)."
+});
+
+/* ============ 03 · DONG ============ */
+CH.push({
+  num:3, cat:"Water", kicker:"Community water canals",
+  title:"Dong", as:"the village-built canal",
+  tag:"A community-built, community-owned earthen canal that diverts a hill stream to the village's paddy — indigenous water engineering shared by the clock.",
+  hero:{src:wm("Birds_eye_view_of_a_paddy_field_near_Bhutiachang,_Udalguri_District.jpg"), cap:"Paddy fields near Bhutiachang, Udalguri — core dong country", credit:"GPhoto15 / Wikimedia, CC BY 4.0", rep:true},
+  lede:"A <em>dong</em> catches a hill stream where it still has height, raises it with a low barrier, and leads it down a gently graded earthen channel to the fields — pure gravity, no pumps, no fuel.",
+  history:[
+    "The dong is most closely tied to the Bodo community of western Assam (Bodoland — Kokrajhar, Baksa, Udalguri, Chirang), where streams off the Bhutan foothills are tapped before they run to waste across sloping land.",
+    "Its exact origin is undocumented and should not be invented; but some channels are nearly a century old, one well-studied Baksa cluster dates to the early 1900s, and communities formalised governance under a dong committee by 1954. The missionary Sidney Endle famously described the Bodos running “a highly efficient and very inexpensive Public Works Department of their own.”",
+    "An honest note on region: the dong belongs to Bodoland, not specifically to Jorhat — the flatter Upper-Assam plains around Jorhat relied more on rainfall, bunded fields and ponds. It is included here as a Northeast-India water tradition worth preserving."
+  ],
+  today:[
+    "The dong is very much alive and being revived. It remains the backbone of dry-season paddy irrigation for thousands of Bodoland households, managed by village water committees that schedule and share the flow.",
+    "It is often preferred over government tube-wells because it needs almost no cash and no fuel. Recent restoration drives (for example by the conservation group Aaranyak in 2025) have repaired canals such as Bhawani and Orang Dong, and the state has added concrete sluice gates while leaving day-to-day control with the traditional committees."
+  ],
+  diagram:`<svg viewBox="0 0 520 200" style="width:100%;height:auto" font-family="Inter,sans-serif" font-size="9.5">
+    <path d="M0 0 L120 0 L60 120 L0 120 Z" fill="#cde0c4"/><text x="14" y="30" fill="#2f5d3a">hills / Bhutan</text>
+    <path d="M70 0 q-10 60 -20 120 q-6 40 -10 80" fill="none" stroke="#3a78c4" stroke-width="6" opacity=".8"/>
+    <text x="20" y="150" fill="#3a78c4">hill stream</text>
+    <!-- check dam -->
+    <rect x="44" y="96" width="26" height="8" fill="#8a6a3a"/><text x="78" y="103" fill="#8a6a3a">check dam (stone &amp; branch)</text>
+    <!-- main canal -->
+    <path d="M58 104 C160 120 260 120 360 140 C420 150 470 150 510 150" fill="none" stroke="#3a78c4" stroke-width="7"/>
+    <text x="250" y="132" fill="#173024">main dong canal</text>
+    <!-- branches -->
+    <g stroke="#3a78c4" stroke-width="3" fill="none">
+      <path d="M230 124 l18 40"/><path d="M300 130 l20 40"/><path d="M370 142 l18 38"/></g>
+    <!-- fields -->
+    <g fill="#e7d27a" stroke="#caa86a"><rect x="232" y="168" width="34" height="22"/><rect x="304" y="172" width="34" height="22"/><rect x="376" y="178" width="34" height="18"/></g>
+    <text x="232" y="200" fill="#4a3d2c">paddy plots, ringed by ali bunds, watered by jamphai feeders</text>
+  </svg>`,
+  how:[
+    "Everything is local and low-cost: earth for the banks, and stone, boulder, log and branch for the diversion barrier (modern upgrades add concrete). The main carrier canal runs typically 2–5 km — the longest about 10 km — widening from source to tail.",
+    "A perennial stream is dammed with a low convex barrier to raise the water into the canal mouth; gravity does the rest. Smaller <em>jamphai</em> feeders branch off to each plot, some water is stored in <em>pukhuri</em> ponds, and each field is ringed by <em>ali</em> earthen bunds that hold the water on the rice."
+  ],
+  parts:[
+    ["Dong","The main earthen carrier canal (about 7–15 ft across)"],
+    ["Check dam","Low convex barrier of stone, boulder &amp; branch at the intake"],
+    ["Jamphai","Smaller feeder canals branching to individual plots"],
+    ["Pukhuri","Storage ponds holding diverted water"],
+    ["Ali","Raised earthen bunds around each paddy plot"]
+  ],
+  tricks:[
+    "Tap the stream high up, where it still has fall, so gravity alone carries the water — no pump ever needed.",
+    "Build the barrier convex and from loose stone and branch — strong enough to divert, cheap and quick to rebuild after the monsoon tears it out.",
+    "Share by the clock: committees release water on a fixed schedule (twice daily in the Pagladiya system) and settle disputes locally.",
+    "Pay a token fee but contribute labour — the real currency is the collective de-silting and rebuilding each year.",
+    "Fight the silt: clearing the sand and boulders that choke the intake is the recurring task that keeps a dong alive."
+  ],
+  facts:[
+    "<b>A village PWD.</b> Endle's century-old line about the Bodos' own cheap, efficient “Public Works Department” is still the best summary of the dong.",
+    "<b>A model of fairness.</b> Water shared by schedule and committee rather than by who owns the biggest pump — increasingly studied under climate stress.",
+    "<b>Cheaper than a tube-well.</b> Its costs are land, stone, earth and shared labour, not fuel and electricity.",
+    "<b>Trans-boundary water.</b> Many dongs are fed by streams rising in Bhutan — the system harvests another country's mountain rain for Assam's rice.",
+    "<b>Being revived, not retired.</b> 2025 restoration projects are reactivating old canals and their traditional water committees."
+  ],
+  gallery:[
+    {src:wm("The_Manas_River_Entering_Indian_Side_from_Bhutan_Himalayas.jpg"), cap:"The Manas entering Assam from Bhutan — the kind of stream a dong taps", credit:"Dasdhritiman / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("Paddy_Field_in_Mushalpur,_Baksa.jpg"), cap:"Paddy fields at Mushalpur, Baksa, in dong country", credit:"Bishal Sarmah / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("Wet_rice_paddy_fields_in_Dibrugarh_district,_Assam,_NE_India.jpg"), cap:"Flooded, freshly sown paddy — what dong water supplies", credit:"Juntora / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("A_rural_scene_in_Jorhat,_Assam.jpg"), cap:"A paddy scene in Jorhat (which relies more on rain and ponds)", credit:"Gitartha Bordoloi / Wikimedia, CC BY-SA 4.0", rep:true}
+  ],
+  honesty:"No freely-licensed photograph of a dong canal itself was available, so the images above show the hill-stream water source and the Bodoland paddy fields a dong serves; all are marked representative. This is a priority slot for the youth team's own field photography in Bodoland.",
+  sources:"India Water Portal, “Dongs — Traditional Water Management of the Bodo” (2002); Down To Earth and Mongabay-India on the dong system; EastMojo / Assam Tribune on 2025 restoration. Images: Wikimedia Commons (credits as captioned)."
+});
+
+/* ============ 04 · LAHONI & KOON ============ */
+CH.push({
+  num:4, cat:"Water", kicker:"Hand water-lifters",
+  title:"Lahoni &amp; Koon", as:"the last-metre lifters",
+  tag:"A matched pair of muscle-powered scoops that lift water the final short rise from a canal-fed pond up onto the paddy — small plot, small scoop; big plot, big scoop.",
+  hero:{src:wm("'Larhoni'-_An_instrument_used_for_sprinkling_water_in_paddy_fields.jpg"), cap:"The Larhoni — a bamboo water-lifter of Assam", credit:"Pranabnlp / Wikimedia, CC BY-SA 4.0"},
+  lede:"Where a <em>dong</em> canal does the kilometres, the Lahoni and Koon do the last metre — scooping water from a collecting pond up over the bund and onto the field. The Lahoni is the small hand-thrown lifter; the Koon is the larger, leg-operated one.",
+  history:[
+    "Both tools belong to the community dong irrigation tradition of the Brahmaputra valley, and both do the same humble job: lift water the final short rise from a dong-fed pond into the paddy.",
+    "They are folk tools of considerable but undatable antiquity, kept alive entirely through use and leaving almost no written archive. The single foundational record is a 2015 survey of Northeast-India water harvesting, which later reviews quote almost word for word.",
+    "An honest note: their documented home is the Bodo dong belt of lower/western Assam (Dimoria, Kokrajhar), not Jorhat specifically. If your fieldwork records these names in the Jorhat area, that is a genuinely new addition to the record."
+  ],
+  today:[
+    "The Lahoni is a low-volume device — about 10 litres a scoop, enough to water roughly two bighas in a day — so it is the tool of the smallholder and the family plot. The Koon moves about 25 litres a cycle and waters four to five bighas a day, the choice for larger plots.",
+    "Both survive most strongly exactly where the dong system survives, used as a fallback for small plots, top-up watering, and where a diesel or electric pump is uneconomic. They are living but receding technologies."
+  ],
+  how:[
+    "The Lahoni is a hand-thrown scoop: the operator dips a shaped, water-holding vessel into the low water, swings it, and empties it over the bund in one rhythmic body motion — the same principle as the Indian swing-basket. Its closest documented relative, the Bodo <em>chili</em>, is built of bamboo with a long handle and a split-bamboo scoop.",
+    "The Koon is documented as a boat-shaped wooden trough worked with the leg or foot: the hollowed body is dipped to flood it, then the powerful leg muscles rock or tip the loaded trough to pour its ~25 litres up onto the field. Using the legs rather than the arms is how a heavier charge stays bearable across a full day."
+  ],
+  tricks:[
+    "Rhythm over force — a relaxed, repeating arc that uses body sway and gravity outlasts straining; two people in time outlast one.",
+    "Choose the lifter by the plot: reach for the Lahoni on a small patch, the Koon when the field is large.",
+    "Let the legs do the lifting (Koon): the big leg muscles tire far less than arms over an irrigation day.",
+    "Mind the wood: keep a hollowed wooden Koon damp and sound so it swells watertight; store it out of harsh sun and check for splits before the season.",
+    "Site the collecting pond as close to field level as the land allows, so every scoop need only clear the bund — and synchronise with the dong's water turn."
+  ],
+  facts:[
+    "<b>Last-metre tools.</b> The canal travels the distance; these only move water the final rise from pond to paddy.",
+    "<b>Precise for folk tools.</b> The record is strikingly exact: ~10 L and ~2 bighas/day (Lahoni); ~25 L and 4–5 bighas/day (Koon).",
+    "<b>A deliberate small/large pair.</b> A household effectively picks its lifter by plot size.",
+    "<b>A boat that never floats.</b> The Koon is shaped like a small wooden boat yet does the opposite of a boat's job — it scoops water up and pours it out.",
+    "<b>You lift water with your leg.</b> Among Indian hand-lifters, the Koon's foot/leg operation is genuinely unusual."
+  ],
+  gallery:[
+    {src:wm("Women_planting_seedlings_at_a_paddy_field_of_Assam.jpg"), cap:"Hand transplanting — the cultivation these lifters serve", credit:"Diganta Talukdar / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("Beautuful_Paddy_Field_in_Jhanji,Sivasagar,Assam.jpg"), cap:"Wet paddy field, Dibrugarh, Upper Assam", credit:"Juntora / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("Wet_rice_paddy_fields_in_Dibrugarh_district,_Assam,_NE_India.jpg"), cap:"A water-holding paddy field, Upper Assam", credit:"Juntora / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("Woman_carrying_harvested_crop_Assam.jpg"), cap:"An Assamese woman carrying harvested paddy", credit:"Ishanjyoti Bora / Wikimedia, CC BY-SA 4.0", rep:true}
+  ],
+  honesty:"Core facts (capacities; the Koon's boat shape and leg operation) are attested; the step-by-step motions are reasoned reconstructions from the tools' form and the documented Bodo <em>chili</em>. Only one exact-tool photo (the Larhoni) exists under a free licence; the rest are representative Assam paddy scenes.",
+  sources:"Sarma &amp; Goswami, “Traditional Water Harvesting in NE India,” Archives of Applied Science Research 7(4), 2015; IJISRT review, 2023. Images: Wikimedia Commons (credits as captioned)."
+});
+
+/* ============ 05 · DHEKI ============ */
+CH.push({
+  num:5, cat:"Post-harvest", kicker:"The foot-powered pounder",
+  title:"Dheki", as:"ঢেঁকী · the rice pounder",
+  tag:"A giant wooden foot-lever that husks paddy and pounds rice into flour — and the heartbeat of Assamese Bihu kitchens, work-songs and weddings.",
+  hero:{src:wm("Dheki_Assam.jpg"), cap:"A dheki — traditional wooden foot-operated rice pounder, Assam", credit:"NabaJyoti / Wikimedia, CC BY-SA 4.0"},
+  lede:"The dheki is a large first-class lever: press the tail with your foot, and a heavy wooden pestle drops into a mortar to crack husk from grain. Because it pounds by impact rather than grinding, it keeps the flour's sticky character — which is why cooks still swear by it.",
+  history:[
+    "The dheki is an ancient lever-and-pestle husking device of the eastern rice belt — Assam, Bengal, Odisha, Nepal and Bangladesh all share versions. In Assam it is woven so deeply into rural life that it is hard to date, and until the mid-twentieth century it was the ordinary household means of turning paddy into rice and rice flour.",
+    "Rice has always been the staple of Assam — it occupies roughly two-thirds of cropped area — so a household tool to de-husk it was effectively universal in villages of Upper Assam, including the Jorhat region.",
+    "Its mechanics are pan-eastern; its cultural embedding — in Bihu, in wedding songs, in the making of <em>pitha</em> and <em>chira</em> — is distinctively Assamese."
+  ],
+  today:[
+    "Electric and diesel rice mills now do the daily bulk milling, and most everyday rice in Jorhat is machine-milled. But the dheki has not vanished.",
+    "It survives because dheki-pounded flour (<em>pitha guri</em>) makes better <em>pitha</em> and <em>chira</em> — the gentle pounding keeps the flour cohesive instead of overheating it. So around Bihu especially, families and women's groups bring out the dheki for festival foods. This is coexistence, not extinction: the mill for daily rice, the dheki for the special and the ceremonial."
+  ],
+  diagram:`<svg viewBox="0 0 520 170" style="width:100%;height:auto" font-family="Inter,sans-serif" font-size="9.5">
+    <line x1="20" y1="140" x2="500" y2="140" stroke="#caa86a" stroke-width="2"/>
+    <!-- fulcrum -->
+    <path d="M300 140 l-16 0 l8 -26 z" fill="#8a6a3a"/><circle cx="300" cy="112" r="4" fill="#22190f"/>
+    <text x="280" y="156" fill="#4a3d2c">fulcrum</text>
+    <!-- beam -->
+    <rect x="70" y="106" width="380" height="12" rx="6" fill="#9c6b35" transform="rotate(-5 300 112)"/>
+    <text x="120" y="92" fill="#22190f">heavy wooden beam (~1.8 m)</text>
+    <!-- pestle -->
+    <rect x="92" y="116" width="12" height="40" fill="#22190f"/>
+    <ellipse cx="98" cy="150" rx="16" ry="6" fill="#7a5a2a"/><text x="40" y="135" fill="#22190f">pestle</text>
+    <!-- mortar -->
+    <path d="M82 140 q16 24 32 0" fill="#cdbfa4" stroke="#8a6a3a"/><text x="60" y="168" fill="#4a3d2c">mortar (grain)</text>
+    <!-- foot -->
+    <rect x="430" y="120" width="34" height="10" rx="4" fill="#2f5d3a"/><text x="430" y="116" fill="#2f5d3a">↓ press with foot</text>
+  </svg>
+  <p class="small" style="margin:6px 0 0">Press the tail, the pestle rises; release, and its own weight drives it into the mortar. A second person sits at the mortar, turning the grain between strikes — the timing the work-songs keep.</p>`,
+  how:[
+    "A long, heavy hardwood beam (around 1.8 m) rests on a low pivot. A stout vertical pestle is fixed at the working end; directly beneath it a wooden or stone mortar is set into the ground, holding the paddy or soaked rice.",
+    "One or two people (traditionally women) press the tail of the beam with the foot to raise the pestle, then release it so its weight drops into the mortar. A second person sits at the mortar and turns and scoops the grain between strikes. The impact loosens the golden husk; repeated pounding de-husks the rice, reduces it to <em>pitha guri</em> flour, or flattens soaked rice into <em>chira</em>. The mix is then winnowed."
+  ],
+  tricks:[
+    "For <em>pitha guri</em>, soak the rice and then part-dry it so it pounds into fine, cohesive flour without scorching — households judge the dampness by feel.",
+    "Low, steady, rhythmic foot-pressure gives cleaner separation than hard fast stamping, and lets the person at the mortar safely turn the grain.",
+    "Pound gently on purpose — keeping the flour's stickiness is exactly what makes superior <em>pitha</em>.",
+    "Work it as social, cooperative labour: women take turns, which is why dheki-work comes with gossip and song.",
+    "Maintenance is the wood: a sound hardwood beam and pestle and a clean mortar — a cracked beam spoils the <em>chira</em>, as one wedding song jokes."
+  ],
+  facts:[
+    "<b>It has its own songs.</b> Assamese women sang dheki-pounding work-songs to keep rhythm; a recorded “Rice Grinding Song” opens “Grind the rice with paddle grinder (Dheki)…”",
+    "<b>It appears in wedding ritual.</b> A recorded marriage grinding-song describes pounding <em>chira</em> for the groom.",
+    "<b>No Bihu without it.</b> The <em>pitha</em>, <em>chira</em> and <em>laru</em> of Bihu depend on dheki-made flour and beaten rice.",
+    "<b>Connoisseurs insist it tastes better.</b> The belief that dheki flour beats machine flour is the main reason the tool survives.",
+    "<b>It's even in the idioms.</b> The eastern saying that “the dheki pounds rice even in heaven” means one's nature follows one everywhere."
+  ],
+  gallery:[
+    {src:wm("Woman_grinding_rice_using_a_Dhinki.JPG"), cap:"A woman operating a foot-lever rice pounder", credit:"Subhashish Panigrahi / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("ঢেঁকি.jpg"), cap:"A dheki (ঢেঁকি) being operated", credit:"Ishu_ria / Wikimedia, CC BY 2.0", rep:true},
+    {src:wm("Dheki_at_Sandwip.jpg"), cap:"A dheki foot-powered husking lever", credit:"Rahat Rahim / Wikimedia, CC BY-SA 3.0", rep:true},
+    {src:wm("Dhinki_in_a_Paraja_house.jpg"), cap:"A pounder installed inside a village house", credit:"Prateek Pattanaik / Wikimedia, CC BY-SA 4.0", rep:true}
+  ],
+  honesty:"The lead image is an Assam dheki; the gallery shows the same device (dheki / dhinki) from elsewhere in eastern India and is marked representative. Folk-song quotations are from an ICAR-ATARI field collection of Assamese agricultural songs.",
+  sources:"Wikipedia, “Dhenki”; “Documentation of traditional hand tools…of Assam” (2021); ICAR-ATARI Umiam, “Agricultural Folk Songs of Assam” (2016). Images: Wikimedia Commons (credits as captioned)."
+});
+
+/* ============ 06 · DULI ============ */
+CH.push({
+  num:6, cat:"Storage", kicker:"Bamboo grain granary",
+  title:"Duli", as:"ডুলি · the grain basket",
+  tag:"A giant woven-bamboo basket, sealed with cow-dung, that turns a year's paddy harvest into a breathing, repairable, almost-free granary.",
+  hero:{src:wm("The_skilled_traditional_duli_maker_creates_large_bamboo_baskets,_called_Dulis,_specifically_designed_for_storing_paddy_seeds._01.jpg"), cap:"A traditional duli-maker with large paddy-storage dulis, Assam", credit:"AjayDas / Wikimedia, CC BY-SA 4.0"},
+  lede:"In an economy where a household had to store its whole year's paddy — and next season's seed — the duli was the answer: a large bamboo basket plastered grain-tight, made by village craftsmen and sold at weekly markets.",
+  history:[
+    "The duli belongs to Assam's exceptionally rich bamboo-and-cane craft, one of the oldest and most characteristic crafts of the state.",
+    "Its history is essentially the history of settled rice farming in Assam, with bamboo as the universal building material — cheap, abundant and endlessly repairable.",
+    "It is a pre-industrial technology that remains in living use; working duli-makers were still being documented in Assam villages in the 2020s."
+  ],
+  today:[
+    "Dulis are still made and used across rural Assam to store paddy and seed for year-round consumption and next year's sowing, documented in districts such as Nagaon and sold by skilled makers at markets.",
+    "They coexist with metal and plastic drums but remain valued for being breathable, cheap, locally repairable, and made from a free local material."
+  ],
+  how:[
+    "A duli is a very large basket woven from bamboo splits — roughly cylindrical, the mouth a little wider than the base, in a twill weave. To make it grain-tight, the inside (and often outside) is plastered with a mix of cow-dung (<em>gobar</em>) and sometimes mud, which dries to seal every gap and helps deter pests and damp.",
+    "It sits raised on a dry platform inside the house or store-hut (<em>bharal ghar</em>), off the damp ground. Threshed paddy is sun-dried thoroughly, the duli is filled, and grain is drawn down through the year — de-husked on the dheki only as needed, with a portion kept back as seed."
+  ],
+  parts:[
+    ["Duli / tali","The large woven-bamboo storage basket / granary"],
+    ["Gobar plaster","Cow-dung sealant filling the weave grain-tight"],
+    ["Bharal ghar","Raised store-hut where the duli stands, off the damp floor"],
+    ["Tukuri / khorahi","Smaller carrying and washing baskets in the same family"]
+  ],
+  tricks:[
+    "Plaster with cow-dung: it fills the weave, stops grain spilling, and its composition helps keep insects and moisture out — a free, renewable sealant.",
+    "Store paddy in the husk, not as milled rice — the husk is a natural protective jacket; de-husk small batches on the dheki only when needed.",
+    "Sun-dry the paddy thoroughly before filling, and keep the duli raised off the floor to guard against ground damp and rot.",
+    "Re-plaster and patch the duli season to season — it is repairable, extending its life cheaply.",
+    "Honour the granary at Kati Bihu — lighting a lamp before the <em>bharal ghar</em> is also a reminder to check and protect the stored crop."
+  ],
+  facts:[
+    "<b>The granary gets a blessing.</b> At Kati Bihu, women light earthen lamps before the grain store and the sacred <em>tulasi</em> plant.",
+    "<b>Cow-dung makes bamboo grain-tight.</b> A neat, almost-free indigenous food-storage technology.",
+    "<b>A nesting family of baskets.</b> Duli (storage), <em>tukuri</em> (carrying) and <em>khorahi</em> (washing) form a graded set, each shaped for its job.",
+    "<b>Paddy, not rice, is stored.</b> Keeping grain in the husk is itself a preservation strategy.",
+    "<b>Still a living craft.</b> Duli-makers were photographed and documented in Assam villages within the last few years — not a museum piece."
+  ],
+  gallery:[
+    {src:wm("The_skilled_traditional_duli_maker_creates_large_bamboo_baskets,_called_Dulis,_specifically_designed_for_storing_paddy_seeds._02.jpg"), cap:"A large woven bamboo duli for paddy storage", credit:"AjayDas / Wikimedia, CC BY-SA 4.0"},
+    {src:wm("The_skilled_traditional_duli_maker_creates_large_bamboo_baskets,_called_Dulis,_specifically_designed_for_storing_paddy_seeds._03.jpg"), cap:"Bamboo dulis for storing paddy seed", credit:"AjayDas / Wikimedia, CC BY-SA 4.0"},
+    {src:wm("Bamboo_Tree_in_Goalpara.jpg"), cap:"Bamboo — the single material the duli is built from", credit:"Himanshum14 / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("Woman_carrying_harvested_crop_Assam.jpg"), cap:"Carrying in the harvest that fills the duli", credit:"Ishanjyoti Bora / Wikimedia, CC BY-SA 4.0", rep:true}
+  ],
+  honesty:"Wikimedia currently holds three exact duli photographs (all by one author) and no dedicated category; two representative images (bamboo material; the harvest) complete the plate. Original duli photography from a Jorhat-area village is the ideal replacement.",
+  sources:"Asia InCH, “Bamboo Nesting Baskets of Assam”; IGNCA, “Bamboo &amp; Cane Culture of Assam”; “Documentation of traditional hand tools…of Assam” (2021). Images: Wikimedia Commons (credits as captioned)."
+});
+
+/* ============ 07 · UKHON ============ */
+CH.push({
+  num:7, cat:"Harvest", kicker:"Paddy harvest &amp; threshing",
+  title:"Ukhon", as:"the grain-and-straw tool",
+  tag:"A simple bamboo harvest-time implement for parting clean grain from straw — and a small lesson in how fast a humble tool's very purpose can blur once it falls out of daily use.",
+  hero:{src:wm("'Ukhon'_-An_instrument_used_in_paddy_harvesting.jpg"), cap:"Ukhon — a traditional Assamese bamboo implement used in paddy harvesting", credit:"Pranabnlp / Wikimedia, CC BY-SA 4.0"},
+  lede:"A correction worth printing: research does <em>not</em> support “ukhon” being a sickle. The Assamese sickle is a separate tool (<em>kaci / kasi</em>). The ukhon is best described as a bamboo paddy harvest / post-harvest implement used to separate grain from straw.",
+  history:[
+    "Ukhon is one of the everyday bamboo hand-tools of the Assamese paddy household — the kind each family traditionally made itself from local bamboo, wood and a little iron.",
+    "It is undocumented in the deep-historical sense — no dated origin exists — but it belongs to the same long-standing bamboo tool-kit as the duli, and to the harvest and threshing stage of the rice cycle.",
+    "It is region-rooted in Assam; its exact antiquity is simply not recorded, which is itself part of why a preservation book matters."
+  ],
+  today:[
+    "As a simple bamboo tool tied to manual harvesting and threshing, ukhon use has declined wherever combine harvesters and mechanical threshers have spread — the same modernisation that displaced the dheki.",
+    "It survives in smallholder, manual paddy operations and village farming where hand-harvesting and hand- or ox-threshing continue, used by both men and women. Honestly, current Jorhat-specific usage figures are not available — treat it as “diminished but locally surviving.”"
+  ],
+  how:[
+    "The documented ukhon is made of bamboo, roughly 80–120 cm long, and used in the harvest sequence. After the cut paddy is dried and threshed — traditionally by oxen treading or by beating — the ukhon is used to work through the heap and separate the grain from the straw, ahead of winnowing.",
+    "It is lightweight, homemade, and replaced rather than repaired: a fresh one is split and shaped from bamboo as needed. The same tool is called <em>ukhon</em> in tribal usage and <em>khongkhai</em> in non-tribal usage."
+  ],
+  tricks:[
+    "Use it at the right moment in the sequence — after drying and threshing, when the straw is brittle and parts easily from the grain.",
+    "Treat it as disposable-cheap: split and shape a new one from bamboo rather than nursing a worn one.",
+    "Work it alongside its companions — the <em>korona</em> for spreading and heaping paddy, and the winnowing tray that follows."
+  ],
+  facts:[
+    "<b>The name flips between communities.</b> The same tool is <em>ukhon</em> (tribal) and <em>khongkhai</em> (non-tribal) — a window into Assam's mixed farming culture.",
+    "<b>It is genuinely under-documented.</b> Ukhon barely appears outside one tool-survey and a single Wikimedia photograph — a real candidate for preservation work.",
+    "<b>Even its job is contested.</b> One source says “paddy harvesting,” another “separating grain from straw” — worth printing, because it shows how quickly a humble tool's purpose blurs.",
+    "<b>It sits in a complete tool-set.</b> Its companions — <em>nangol</em>, <em>moi</em>, <em>korona</em>, <em>juwoli</em>, <em>larhoni</em> — map the whole traditional paddy workflow.",
+    "<b>It is not a sickle.</b> Flagging the brief's assumption and correcting it is itself an act of preservation accuracy."
+  ],
+  gallery:[
+    {src:wm("'Korona'-An_apparatus_used_for_spreading_out_or_amassing_paddy.jpg"), cap:"Korona — for spreading out and gathering paddy", credit:"Pranabnlp / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("'Moi'-_An_apparatus_used_for_smoothening_soil_after_ploughing.jpg"), cap:"Moi — a companion field tool", credit:"Pranabnlp / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("নাঙল.jpg"), cap:"Nangol — the plough that opens the same cycle", credit:"Kuldhar Rabha / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("'Larhoni'-_An_instrument_used_for_sprinkling_water_in_paddy_fields.jpg"), cap:"Larhoni — water-sprinkler from the same tool-set", credit:"Pranabnlp / Wikimedia, CC BY-SA 4.0", rep:true}
+  ],
+  honesty:"There is one verified exact-tool photograph of the ukhon; the gallery shows its companion tools from the same Assam documentation collection and is marked representative. Its precise function and Jorhat-area usage are exactly what on-ground interviews should pin down.",
+  sources:"“Documentation of traditional hand tools in tribal &amp; non-tribal households of Assam” (2021); Wikimedia Commons, “Agricultural tools in Assam.” Images: Wikimedia Commons (credits as captioned)."
+});
+
+/* ============ 08 · MOI-TOKA ============ */
+CH.push({
+  num:8, cat:"Tillage", kicker:"Bamboo leveller &amp; barrow",
+  title:"Moi-toka", as:"মৈ · the field leveller",
+  tag:"The bamboo ladder dragged across a flooded, ploughed field to smooth the mud — with the farmer riding it for weight — and its split-bamboo dragging cousin.",
+  hero:{src:wm("'Moi'-_An_apparatus_used_for_smoothening_soil_after_ploughing.jpg"), cap:"The moi (মৈ) — used in Assam for smoothening soil after ploughing", credit:"Pranabnlp / Wikimedia, CC BY-SA 4.0"},
+  lede:"After the plough comes the <em>moi</em>: a ladder-like bamboo or wooden frame dragged flat across the puddled field to break clods and level the mud, so water sits evenly and seedlings can be transplanted. The <em>moi-toka</em> is its split-bamboo dragging/barrow partner.",
+  history:[
+    "The moi belongs to the oldest layer of Assam's wet-rice toolkit. Once a field is ploughed with the <em>nangol</em> and puddled under monsoon water, the soil must be levelled — uneven mud drowns some plants and strands others — and the moi is the tool that does the final smoothing.",
+    "It is a shared, pan-Assamese implement, documented across Boro, Mising, Dimasa and non-tribal households, which places it firmly in the Jorhat / Upper-Assam landscape.",
+    "An honest note on the name: the <em>moi</em> (leveller) is very well documented; <em>moi-toka</em> is attested mainly by a single Assam photograph describing “a piece of bamboo split at one end by which a barrow is drawn.” The best-documented anchor for this entry is therefore the moi itself."
+  ],
+  today:[
+    "The moi is still in genuine use, especially on small and medium family farms in Upper Assam where fields are small, wet and awkward for machinery. It typically coexists with tractor-mounted levellers and rotavators rather than being fully replaced.",
+    "The bullock- or hand-drawn moi remains common for smallholders and for the corners and edges machines miss; the split-bamboo “toka” dragging implements survive in the same niche of light hauling around field and homestead. The honest picture is coexistence and gradual decline."
+  ],
+  how:[
+    "The moi is built of bamboo and/or wood — a ladder-like frame or heavy plank, the bamboo versions lashed with cane. It is laid flat on the surface of the flooded, ploughed field and harnessed to a pair of bullocks (via the <em>juwoli</em> yoke) or pulled by hand.",
+    "As it is dragged, its flat underside shears off clods, presses high spots down and fills hollows, leaving a smooth bed of mud. The operator often stands on the moi, adding body weight so it bites — turning the worker's own body into the down-force, with no moving parts at all."
+  ],
+  steps:[
+    "Plough the field with the <em>nangol</em>.",
+    "Flood and puddle it with monsoon or channelled water.",
+    "Plough/puddle repeatedly — commonly four to six passes — until the soil is soft slurry.",
+    "Drag the moi across the surface, often in two crossing directions, riding it for weight.",
+    "Leave a smooth, even bed ready for transplanting seedlings."
+  ],
+  tricks:[
+    "Stand on it for weight — the single most common trick; heavier pressure means a flatter, better-sealed bed.",
+    "Time it to the monsoon, when the field is well-flooded and the soil fully puddled — levelling under-watered soil just leaves clods.",
+    "Drag in crossing directions to erase the ridges left by the plough lines.",
+    "Choose bamboo over wood for the wet — light to drag through sucking mud and trivially cheap to remake when it cracks.",
+    "Keep a small bamboo moi/toka for the field margins and bund-sides even on mechanised farms."
+  ],
+  facts:[
+    "<b>One of a family.</b> Moi, <em>nangol</em>, <em>juwoli</em>, <em>doli mari</em>, <em>korona</em>, <em>larhoni</em> — each step of rice growing has its own purpose-built tool.",
+    "<b>The farmer is the engine.</b> Riding the leveller makes the operator's own body the down-force — an elegant no-moving-parts design.",
+    "<b>It survives mostly in images.</b> The moi-toka's firmest record is one geotagged Assam photograph (2021) — a reminder of how much rural material culture lives in pictures, not books.",
+    "<b>Tied to the Bihu calendar.</b> The whole levelling-and-transplanting cycle is governed by the monsoon that the Bihu festivals mark.",
+    "<b>Same logic as the fish traps.</b> Bambo­o is chosen here for the same reasons as Assam's famous bamboo fishing traps — one material culture, spanning field and water."
+  ],
+  gallery:[
+    {src:wm("'Moi-toka'-_a_piece_of_bamboo_split_at_one_end_by_which_a_barrow_is_drawn,_used_in_Assam.jpg"), cap:"The moi-toka — split-bamboo dragging/barrow implement, Assam", credit:"Pranabnlp / Wikimedia, CC BY-SA 4.0"},
+    {src:wm("নাঙল.jpg"), cap:"The nangol, whose work the moi finishes", credit:"Kuldhar Rabha / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("'Doli_Mari'-_An_instrument_used_for_grinding_of_soil_lumps_after_ploughing.jpg"), cap:"The doli mari, which breaks clods alongside the moi", credit:"Pranabnlp / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("Women_planting_seedlings_at_a_paddy_field_of_Assam.jpg"), cap:"Transplanting into the smooth bed the moi prepares", credit:"Diganta Talukdar / Wikimedia, CC BY-SA 4.0", rep:true}
+  ],
+  honesty:"The moi is fully documented; <em>moi-toka</em> is thinly attested, so this entry is anchored on the well-recorded moi and flags the uncertainty rather than inventing detail. The exact moi-toka photograph appears in the gallery.",
+  sources:"Wikimedia Commons, “Agricultural tools in Assam”; “Documentation of traditional hand tools…of Assam” (2021). Images: Wikimedia Commons (credits as captioned)."
+});
+
+/* ============ 09 · BAMBOO DRIP IRRIGATION ============ */
+CH.push({
+  num:9, cat:"Water", kicker:"Gravity bamboo-pipe irrigation",
+  title:"Bamboo Drip Irrigation", as:"the 200-year-old drip line",
+  tag:"A two-century-old network of split-bamboo pipes that carries spring water across kilometres of hillside and meters it, drop by drop, to each plant — with no metal, no pump and no energy bill.",
+  hero:{src:wm("Agriculture_Hills_Jowai_Meghalaya_India_December_2012.jpg"), cap:"Hill farms near Jowai, in the heartland of bamboo drip irrigation", credit:"Kinshuk Kashyap / Wikimedia, CC BY 2.0", rep:true},
+  lede:"Tap a hilltop spring, lead it into a wide bamboo channel, then split it through four or five descending stages until water arrives at each plant as a trickle of 20–80 drops a minute — metered not by valves but by the geometry of the bamboo.",
+  history:[
+    "This is one of the oldest surviving examples of indigenous water engineering in the subcontinent, widely dated to roughly 200 years of continuous use and developed by the tribal farmers of Meghalaya — principally the Khasi and Jaintia.",
+    "The hills are steep, rocky and porous: soil holds water poorly and slopes are too broken to cut conventional ground channels. Rather than fight the terrain, farmers read it — tapping perennial springs near the hilltops and letting gravity carry water down through bamboo, the one material the forest gives in abundance.",
+    "An honest note on region: bamboo drip irrigation is a <strong>Meghalaya</strong> tradition, not a practice of the Jorhat plains. Assam enters the story through kinship, not possession — the two share one bamboo culture, and Assam's own gravity-fed parallel is the <em>dong</em>. It is included here as the Northeast's masterpiece of bamboo water engineering."
+  ],
+  today:[
+    "It is not a museum piece: smallholder farmers in Meghalaya still use it to irrigate betel leaf and black pepper grown under arecanut palms during the dry months.",
+    "Researchers at Central Agricultural University, Imphal, with ICIMOD, have refined rather than replaced it — connecting the bamboo network to hilltop rainwater-harvesting ponds for year-round use; paired with straw mulch this saves a further 25–30% of water. Bodies such as the Centre for Science and Environment hold it up as a model of low-cost, climate-resilient water harvesting."
+  ],
+  diagram:`<svg viewBox="0 0 520 200" style="width:100%;height:auto" font-family="Inter,sans-serif" font-size="9">
+    <path d="M0 200 L0 40 L150 70 L300 120 L520 150 L520 200 Z" fill="#cfe0c2"/>
+    <circle cx="30" cy="46" r="10" fill="#3a78c4"/><text x="44" y="44" fill="#3a78c4">hilltop spring · 18–20 L/min</text>
+    <!-- staged pipes -->
+    <path d="M34 50 L150 78" stroke="#9c6b35" stroke-width="8"/><text x="60" y="96" fill="#7a5a2a">main pipe</text>
+    <path d="M150 78 L300 124" stroke="#9c6b35" stroke-width="6"/><text x="190" y="140" fill="#7a5a2a">secondary</text>
+    <path d="M300 124 L430 150" stroke="#9c6b35" stroke-width="4"/><text x="330" y="166" fill="#7a5a2a">tertiary</text>
+    <path d="M430 150 L500 162" stroke="#9c6b35" stroke-width="2.5"/>
+    <!-- plants + drops -->
+    <g fill="#2f5d3a"><path d="M470 168 l-5 -14 l10 0 z"/><path d="M486 170 l-5 -14 l10 0 z"/></g>
+    <g fill="#3a78c4"><circle cx="468" cy="176" r="2"/><circle cx="484" cy="178" r="2"/></g>
+    <text x="430" y="194" fill="#173024">20–80 drops/min at each plant</text>
+    <text x="350" y="46" fill="#4a3d2c">4–5 stages · diameter narrows at each step</text>
+  </svg>`,
+  how:[
+    "It is pure gravity engineering — no pumps, no metal, no external energy. Pipes are bamboo of varying diameters: the internal nodes are knocked out so water flows freely, and the cane is split so part of its bore becomes an open trough. The whole apparatus is held by forked branches and bound with fibre twine, all shaped with the <em>dao</em> (the local machete).",
+    "Wide channels carry the larger initial flow; as water descends it is divided into progressively smaller pipes, with small bamboo shoots acting as diverters around rocks and bends. The final delivery pipes sit 10–15 cm above the soil. Some 18–20 litres a minute enter the main channel and, narrowed stage by stage over hundreds of metres, are reduced to 20–80 drops a minute at each plant. Two workers can build a one-hectare system in about fifteen days."
+  ],
+  tricks:[
+    "Vary the diameter on purpose — wide canes for the high-volume upper reaches, narrow ones lower down — using the changing bore as a hand-tuned pressure reducer.",
+    "Divert around obstacles with small bamboo shoots rather than re-routing the whole line; the network bends to the terrain.",
+    "Read the slope: size and angle each section to the gradient so the same flow can be spread or concentrated as needed.",
+    "Match it to dry-season crops, and (in the modern version) draw on hilltop ponds for year-round flow.",
+    "Maintain after the monsoon — bamboo lasts about three years, so clear silt, re-bind supports and replace rotted canes."
+  ],
+  facts:[
+    "<b>From a gush to a trickle.</b> ~18–20 L/min in; only 20–80 drops/min out at each plant — achieved with nothing but tapering split bamboo.",
+    "<b>No metal, no pump, no bill.</b> The whole network is bamboo, forked branches and twine, shaped with a single tool and run on gravity.",
+    "<b>It crosses kilometres</b> of broken hillside that would defeat a conventional dug channel.",
+    "<b>Two people, fifteen days, one hectare</b> — then maintained for about three years before the bamboo needs replacing.",
+    "<b>Old design, new science.</b> Linking it to hilltop ponds and adding straw mulch cuts water use a further 25–30%."
+  ],
+  gallery:[
+    {src:wm("Bamboo_Tree_in_Goalpara.jpg"), cap:"Bamboo — the single material the whole system is built from", credit:"Himanshum14 / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("Betel_nut_plants_in_Baithalangso,Assam.jpg"), cap:"Areca/betel plantation — the crop the system feeds", credit:"Pallab Kumar Nath / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("Bamboo_Bridge,_Meghalaya.jpg"), cap:"A bamboo bridge — the same tribal bamboo engineering", credit:"Ashwin Kumar / Wikimedia, CC BY-SA 2.0", rep:true},
+    {src:wm("Garo_fishing_net_made_from_bamboo.jpg"), cap:"Split-and-weave bamboo skill, the craft behind the pipes", credit:"Subodh Kulkarni / Wikimedia, CC BY-SA 4.0", rep:true}
+  ],
+  honesty:"No freely-licensed photograph of the actual bamboo-pipe network was available, so the gallery shows the bamboo material, the crop it serves and the same bamboo-engineering culture — all marked representative. Exact-system photos exist at the Centre for Science and Environment but need permission to reprint.",
+  sources:"Centre for Science and Environment, “Bamboo Drip Irrigation”; ICIMOD Resilient Mountain Solutions; Swami et al., research on bamboo drip irrigation, Meghalaya. Images: Wikimedia Commons (credits as captioned)."
+});
+
+/* ============ 10 · CHILI ============ */
+CH.push({
+  num:10, cat:"Water", kicker:"Bodo water lifter",
+  title:"Chili", as:"the Bodo bamboo scoop",
+  tag:"A long-handled bamboo scoop of the Bodo community for spot-watering paddy — one of the few Bodo water-lifting hand-tools documented by name, and quietly going plastic.",
+  hero:{src:wm("Typical_Bodo_Village_in_Baksa_District,_Assam.jpg"), cap:"A typical Bodo village, Baksa district, Bodoland, Assam", credit:"Sujan Bandyopadhyay / Wikimedia, CC BY-SA 4.0", rep:true},
+  lede:"The Chili is what a Bodo farmer reaches for when gravity alone won't deliver water to a particular patch of paddy: a long bamboo handle with a splayed split-bamboo scoop, dipped and flung to water the spots the canal misses.",
+  history:[
+    "The Bodo (Boro) are among the largest indigenous communities of Assam, concentrated in Bodoland — Kokrajhar, Udalguri, Chirang, Baksa — and are traditionally wet-rice cultivators whose toolkit is built almost entirely from self-harvested bamboo, cane, wood and a little iron.",
+    "The Chili sits within that kit as a manual water-lifter. Honestly, no source gives a date of origin; it belongs to the same self-sufficient, home-made tradition as the Bodo plough (<em>nangal</em>) and sickle.",
+    "Documentation is genuinely sparse — the Chili appears by name in essentially one scholarly survey (Brahma &amp; Daimary, 2017), which records its materials and dimensions in only a few sentences. Where details below are inferred, this is stated."
+  ],
+  today:[
+    "The Chili is recorded as a tool used “to sow water to the paddy fields wherever necessary” — spot-watering the parts a canal flow does not reach, and noted as mostly used by male farmers.",
+    "The clearest sign of its living status is a single telling detail: its working scoop, traditionally knotted split bamboo, is now “at present” sometimes made from plastic. So it is still made and used, quietly modernising in its materials, even as hand-lifting in general gives way to pumps."
+  ],
+  how:[
+    "The Chili is made basically of bamboo and comes in different sizes. The one good source records a long bamboo handle (about 89 cm long, 16 cm wide) and a working area or scoop (about 55 cm), traditionally of knotted split bamboo, now sometimes plastic.",
+    "From its shape and stated purpose it reads as a hand-held scoop / throw-shovel water-lifter: the splayed woven end is dipped into a channel or pond and used to scoop and fling water up onto the paddy a short lift away. Transparently, the exact grip, lift height and volume per stroke are not documented anywhere found — “dip, scoop and throw” is a reasonable inference from the tool's form, not a recorded procedure."
+  ],
+  tricks:[
+    "Use it as a finishing tool, not a primary one — for topping up the corners and high spots the canal and field bunds miss.",
+    "Substitute materials on the part that wears: the recorded shift from knotted split bamboo to plastic in the scoop is the one genuine adaptation the literature captures.",
+    "Repair it yourself — like all Bodo bamboo tools, the realistic upkeep is re-weaving or replacing the scoop by hand.",
+    "Make it to size — the Chili is built to order from bamboo for the plot and the worker, not as one standard object."
+  ],
+  facts:[
+    "<b>A rare named lifter.</b> The Chili may be the only Bodo water-<em>lifting</em> hand tool documented by name — the community's water heritage is overwhelmingly about <em>dong</em> canals.",
+    "<b>Already going plastic.</b> The same description that records its split-bamboo scoop notes Bodos “at present” make that surface from plastic — a living tool modernising mid-stride.",
+    "<b>Made to order.</b> It comes in a range of sizes, shaped from bamboo by the farmers themselves.",
+    "<b>Gendered in the record.</b> The one academic description explicitly notes it is “mostly used by male farmers.”",
+    "<b>Anchored in the Bodo heartland.</b> It was documented in villages of Kokrajhar and Udalguri, firmly within the core Bodo region of Assam."
+  ],
+  gallery:[
+    {src:wm("'Larhoni'-_An_instrument_used_for_sprinkling_water_in_paddy_fields.jpg"), cap:"The Larhoni — closest documented relative of the Chili", credit:"Pranabnlp / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("Paddy_Field_in_Mushalpur,_Baksa.jpg"), cap:"A paddy field at Mushalpur, Baksa, Bodoland", credit:"Bishal Sarmah / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("A_Lonely_Tree_Amidst_a_Paddy_Field_in_Mushalpur,_Baksa.jpg"), cap:"Bodoland paddy land, Baksa district", credit:"Bishal Sarmah / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("Paddy_cultivation_in_Nagaon.jpg"), cap:"Hand cultivation a tool like the Chili serves", credit:"Diganta Talukdar / Wikimedia, CC BY-SA 4.0", rep:true}
+  ],
+  honesty:"No photograph of the Chili itself could be found under a free licence; the lead images show its closest documented relative (the Larhoni) and authentic Bodoland context, marked representative. Volume per stroke, lift height and Bodo part-names are undocumented — prime targets for original interviews.",
+  sources:"Brahma &amp; Daimary, “The Traditional Agricultural Tools and Technology used by the Bodos,” IOSR-JHSS 22(5), 2017. Images: Wikimedia Commons (credits as captioned)."
+});
+
+/* ============ 11 · SEN, KOBAI & ZEKHAI ============ */
+CH.push({
+  num:11, cat:"Fishing", kicker:"Bamboo fishing traps",
+  title:"Sen, Kobai &amp; Zekhai", as:"the bamboo fish-traps",
+  tag:"Three split-bamboo fishing tools — a scoop, a one-way cage and a waist-creel — from Assam's vast vocabulary of traps tuned to specific waters and specific fish.",
+  hero:{src:wm("Community_fishing_at_Jonbeel_mela,_Assam.jpg"), cap:"Community fishing at the Jonbeel Mela, Assam", credit:"Gitartha Bordoloi / Wikimedia, CC BY-SA 4.0"},
+  lede:"In a land of rivers, floods and <em>beels</em> (floodplain wetlands), Assam evolved a whole language of bamboo traps. <em>Zekhai</em> is a triangular scoop, <em>sen</em> a one-way valve cage, and <em>kobai</em> the narrow-necked basket tied at the fisher's waist to hold the catch.",
+  history:[
+    "Assam's bamboo fishing traps are an ancient, everyday technology of a land defined by water — the Brahmaputra and its tributaries, the seasonal floods, and the beels that fill each monsoon. Across rivers, wetlands and the paddy fields themselves, communities built a vocabulary of split-bamboo traps tuned to each water and each fish.",
+    "The names <em>sen</em>, <em>kobai</em> (khobai) and <em>zekhai</em> (jekhai) are best documented as Bodo-Kachari terms, within the wider Assamese trap family that also includes the <em>jakoi</em>, <em>polo</em>, <em>sepa</em>, <em>dingora</em> and <em>khaloi</em>.",
+    "An honest note: the Bodo homeland is western Assam rather than Jorhat. In Upper Assam / Jorhat the everyday equivalents are the <em>jakoi</em> (scoop), <em>sepa/dingora/khoka</em> (valve cage-traps) and <em>khaloi</em> (waist creel) — the same mechanisms under local names."
+  ],
+  today:[
+    "These tools are still in active use, especially in rural and tribal Assam, for household and small-scale fishing in beels, ponds, streams and inundated paddy fields after the rice is cut. The scoop and waist-creel in particular remain common, often used by women wading the shallows.",
+    "They coexist with nylon gill nets, which have taken over larger commercial catches; but the bamboo traps persist because they are cheap, locally made, biodegradable and selective — designs like the jakoi and polo let undersized fish escape, which traditional users value. Community fishing festivals keep them alive too."
+  ],
+  how:[
+    "All three are woven from split-bamboo splinters (locally <em>dai</em>), lashed with cane, entirely plant-based and biodegradable. The <em>zekhai/jakoi</em> is a triangular bamboo mesh basket on a frame with a holding rod at the apex: pushed and dragged through shallow muddy water, it sweeps in small fish, prawns and shrimp, which are then lifted clear.",
+    "The <em>sen</em> is a hollow cylindrical cage with an inward-facing valve mouth — fish swim in with the current but the springy bamboo fingers block their exit; it is set in channels and paddy-field outlets and checked later (the same principle as the <em>sepa</em>). The <em>kobai/khaloi</em> is a narrow-mouthed bamboo pot lashed at the hip so the fisher's hands stay free; the catch is dropped through the narrow neck, which stops it jumping back out, and kept alive in the water. A classic outfit pairs an active catcher (scoop or cover-trap) with a passive store (waist-creel) and set-and-wait valve traps."
+  ],
+  parts:[
+    ["Zekhai / jakoi","Triangular bamboo scoop dragged through the shallows"],
+    ["Sen / sepa","Cylindrical one-way valve cage set in channels"],
+    ["Kobai / khaloi","Narrow-necked waist creel that holds the live catch"],
+    ["Dai","The split-bamboo slips everything is woven from"]
+  ],
+  tricks:[
+    "Fish the falling flood — the prime season is the monsoon and just after, when fish move between beels and fields; set valve traps where draining water funnels them.",
+    "Read the depth: scoops and cover-traps for shallow muddy shelves; cylindrical valve traps for channels and stream runs.",
+    "Wade and scoop: the zekhai-plus-kobai combination is the classic women's method — catch with one tool, store at the waist, move along the shallows.",
+    "Keep the mesh gaps deliberate so juveniles slip through — a built-in conservation habit that protects next season's stock.",
+    "Maintain by drying bamboo between seasons to prevent rot, re-lashing loosened cane, and simply re-weaving damaged traps — the material is free and local."
+  ],
+  facts:[
+    "<b>Fishing is a festival.</b> At the Jonbeel Mela and during Magh Bihu, whole villages descend on a beel together at dawn for a mass communal catch.",
+    "<b>Gendered tools.</b> The triangular scoop and the waist-creel are strongly associated with women's fishing.",
+    "<b>One trap, many names.</b> The valve-trap idea is <em>sen</em> (Bodo), <em>sepa</em>, <em>dingora</em> (oblong) and <em>khoka</em> (cylindrical) across communities.",
+    "<b>Built-in sustainability.</b> Researchers note these traps are selective and non-destructive, letting small fish escape — now praised by fisheries scientists.",
+    "<b>A whole economy in one plant.</b> From the slips called <em>dai</em> to the finished traps, an entire fishing technology is woven from bamboo — the aquatic twin of the field tools in this book."
+  ],
+  gallery:[
+    {src:wm("Bamboo_assamese_traditional_Jakoi-Khaloi.jpg"), cap:"Jakoi (= zekhai scoop) and khaloi (= kobai creel) together", credit:"Rumi Borah / Wikimedia, CC BY-SA 4.0"},
+    {src:wm("Instrument_of_fishing_-_Polo.jpg"), cap:"Polo — a bamboo cover-trap pressed over fish", credit:"Kausika Bordoloi / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("A_man_placing_Sepa_at_a_stream_to_catch_fish,_Kakoijana,_Assam.jpg"), cap:"Setting a sepa (= sen valve-trap) in a stream", credit:"Gitartha Bordoloi / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("Small_fishes_kept_in_a_'khaloi'.jpg"), cap:"Catch held in a khaloi (= kobai waist creel)", credit:"Gitartha Bordoloi / Wikimedia, CC BY-SA 4.0", rep:true},
+    {src:wm("Group_Fishing_at_the_occasion_of_Magh_Bihu.jpg"), cap:"Community fishing at Magh Bihu (Uruka), Assam", credit:"Bikash Dihingiya / Wikimedia, CC BY-SA 4.0"}
+  ],
+  honesty:"<em>Sen, kobai</em> and <em>zekhai</em> are authentic Bodo-Kachari names but thinly photographed; the gallery shows their well-documented Upper-Assam equivalents (jakoi, sepa, khaloi, polo) and community-fishing context, with equivalents marked representative.",
+  sources:"“Fish trapping devices and methods in Assam,” Indian J. Fisheries 58(2); studies of traditional fishing gear of the Bodos, Kokrajhar; Wikimedia Commons, “Fishing in Assam.” Images: Wikimedia Commons (credits as captioned)."
+});
+
+renderAll(CH);
+</script>
+</body>
+</html>
